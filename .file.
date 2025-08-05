@@ -1,0 +1,25 @@
+--{Services}
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+local PlayerGui = player:WaitForChild("PlayerGui")
+
+--{GUI}
+local ScreenGui = Instance.new("ScreenGui")
+ScreenGui.Name = "EpikGUI"
+ScreenGui.IgnoreGuiInset = true
+ScreenGui.Parent = PlayerGui
+
+--{Button}
+local TextButton = Instance.new("TextButton")
+TextButton.Name = "EpikButton"
+TextButton.Text = "Rizzler"
+TextButton.Visible = true
+TextButton.Position = UDim2.new(0.9, 0, 0.9, 0)
+TextButton.Size = UDim2.new(0.1, 0, 0.1, 0)
+TextButton.Parent = ScreenGui
+TextButton.TextScaled = true
+TextButton.BackgroundTransparency = 1
+TextButton.TextColor3 = Color3.new(1, 0, 0)
+
+--{API VERSION}
+-- 1.0.0 - Outdated
